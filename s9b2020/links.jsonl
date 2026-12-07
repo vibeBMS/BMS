@@ -1,5 +1,5 @@
-{"url":"https://bit.ly/2RAAiUy","state":"error","size":0,"charts":0,"code":"other","error":"a redirect from https to http: not followed","at":1796053672}
-{"url":"https://bit.ly/3caoHmQ","state":"error","size":0,"charts":0,"code":"other","error":"a redirect from https to http: not followed","at":1796053672}
+{"url":"https://bit.ly/2RAAiUy","state":"error","size":0,"charts":0,"code":"other","error":"a redirect from https to http: not followed","at":1796658384}
+{"url":"https://bit.ly/3caoHmQ","state":"error","size":0,"charts":0,"code":"other","error":"a redirect from https to http: not followed","at":1796658384}
 {"url":"https://drive.google.com/open?id=1yEGRGzY7VsUT6iRNTkdw0BqXgIuwRiMt","state":"archive","kind":"main","format":"zip","size":17305264,"charts":4,"title":"Cybenko's Theorem","at":1795446610}
 {"url":"https://drive.google.com/open?id=1gJaMQ8d6htbBWvAVyvQ2NjjqLzHb8TL2","state":"archive","kind":"main","format":"zip","size":109751935,"charts":4,"title":"Cybenko's Theorem","at":1795446613}
 {"url":"https://www.dropbox.com/s/dced11rqdkthx5u/kadodenotobira_sakurahitohira.zip?dl=1","state":"archive","kind":"main","format":"zip","size":18804249,"charts":6,"title":"門出の扉、桜ひとひら [Hyper]","at":1795446614}
@@ -13,7 +13,7 @@
 {"url":"https://drive.google.com/open?id=15miJs9KveJ44nAKZspBUBcT8Gd5L334V","state":"archive","kind":"main","format":"zip","size":10131453,"charts":4,"title":"キマグレ☆テキトウ・アンサンブル→コミュニケーション Re:Dive!","at":1795446641}
 {"url":"https://drive.google.com/open?id=155Hod9Rif_MmlF_b0lYKQzXEuEWbEK2n","state":"archive","kind":"media","format":"zip","size":86069,"charts":0,"at":1795446643}
 {"url":"https://drive.google.com/open?id=1OFjaBVZaMPmCljFbHIFawhcSExySGY3I","state":"archive","kind":"addon","format":"zip","size":12828,"charts":1,"title":"キマグレ☆テキトウ・アンサンブル→コミュニケーション Re:Dive!","at":1795446644}
-{"url":"https://mega.nz/file/X8sjTQRB#VAqqjqqGjxnffM-1xwpcyO6ZFkq0OdBdFWrh0N53u0k","state":"error","size":0,"charts":0,"code":"other","error":"MEGA refused ([-16])","at":1796053672}
+{"url":"https://mega.nz/file/X8sjTQRB#VAqqjqqGjxnffM-1xwpcyO6ZFkq0OdBdFWrh0N53u0k","state":"error","size":0,"charts":0,"code":"other","error":"MEGA refused ([-16])","at":1796658384}
 {"url":"https://anonymous.nekokan.dyndns.info/data/zu/Arazome_zu.zip","state":"archive","kind":"main","format":"zip","size":8947408,"charts":4,"title":"あらぞめ[9_BEGINNER]","at":1795446646}
 {"url":"https://drive.google.com/uc?id=1wdK-uIzcbRwMgNFxAw1qt1VoBgAOgJEO","state":"gone","size":0,"charts":0,"code":"status","error":"HTTP 404","at":1795446646}
 {"url":"https://drive.google.com/open?id=1VDSTgTgZ4xSRba2IkHI1tk-uqomGB2JK","state":"archive","kind":"main","format":"rar","size":32124733,"charts":3,"title":"The Tiger Eyes","at":1795446648}
@@ -29,7 +29,7 @@
 {"url":"https://drive.google.com/open?id=1dSNaZVka4ULuPbhwczYYL0ZjVB-14A4n","state":"archive","kind":"main","format":"zip","size":38813075,"charts":5,"title":"\"hello, there\"","at":1795446665}
 {"url":"https://drive.google.com/file/d/1niEixMGZiP_LFQHhjIJj6-B8VxyY2MHq/view?usp=sharing","state":"archive","kind":"main","format":"rar","size":3461979,"charts":2,"title":"Ratman's Terrarium Medley","at":1795446669}
 {"url":"https://drive.google.com/uc?id=17HUVTSbYu3-UtCFCHh4kBhnnnURi-M6v","state":"archive","kind":"main","format":"zip","size":12376608,"charts":3,"title":"AngelPainter","at":1795446672}
-{"url":"http://yaritaihoudie.free.fr/bms/boxofsins/eagle_tears.rar","state":"error","size":0,"charts":0,"code":"other","error":"io: failed to lookup address information: Name or service not known","at":1796053673}
+{"url":"http://yaritaihoudie.free.fr/bms/boxofsins/eagle_tears.rar","state":"error","size":0,"charts":0,"code":"other","error":"io: failed to lookup address information: Name or service not known","at":1796658384}
 {"url":"https://drive.google.com/uc?id=1WAI8OKO7ba7muI2TOoF0io6ibywWACCT","state":"archive","kind":"main","format":"zip","size":16463423,"charts":4,"title":"Fall Mirage ((Fall)) [HYPER]","at":1795446676}
 {"url":"https://www.dropbox.com/s/o80in7klnml2eeg/%5Bnonomori%5Dran.zip?dl=1","state":"archive","kind":"main","format":"zip","size":36293055,"charts":3,"title":"蘭【H】","at":1795446678}
 {"url":"https://www.dropbox.com/s/29k3oo1e3lz4lsn/heroism.zip?dl=1","state":"archive","kind":"main","format":"zip","size":39931881,"charts":5,"title":"マジカルVミラクル☆ヒロイズム[NORMAL]","at":1795446680}
