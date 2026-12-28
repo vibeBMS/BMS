@@ -1070,7 +1070,13 @@
   "page": "https://manbow.nothing.sh/event/event.cgi?action=More_def&num=89&event=123",
   "files": [],
   "links": [
-   "http://muffler.red/downloadContents/G2R2018/[G2R2018]Gecko(LQMovie%2Cogg).zip"
+   "http://muffler.red/downloadContents/G2R2018/[G2R2018]Gecko(HQMovie%2Cogg).zip",
+   "http://muffler.red/downloadContents/G2R2018/[G2R2018]Gecko(LQMovie%2Cogg).zip",
+   "http://muffler.red/downloadContents/G2R2018/[G2R2018]Gecko(HQMovie%2Cwav).zip",
+   "http://muffler.red/downloadContents/G2R2018/[G2R2018]Gecko(LQMovie%2Cwav).zip"
+  ],
+  "addons": [
+   "http://muffler.red/downloadContents/G2R2018/Gecko_SPLH.zip"
   ]
  },
  {
